@@ -1,3 +1,6 @@
+This integration was created by Benjamin MARCHAND (cyberbobjr) - thanks for sharing! The code can be found here: https://github.com/cyberbobjr/okta-nativescript
+
+
 # Proof Of Concept - Okta integration with NativeScript
 
 ## Pre-requisites
